@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>10 Sec Maths Game</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <link href="index.css" rel="stylesheet" type="text/css" />
+    <script defer src="index.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <div class="col-xs-12">
+          <h2 class="title">10 Sec Maths Game</h2>
+
+          <div class="well well-sm">
+            <div class="form-inline ops">
+              <label class="checkbox-inline">
+                <input type="checkbox" class="op" value="+" checked> +
+              </label>
+              <label class="checkbox-inline">
+                <input type="checkbox" class="op" value="-"> −
+              </label>
+              <label class="checkbox-inline">
+                <input type="checkbox" class="op" value="*"> ×
+              </label>
+              <label class="checkbox-inline">
+                <input type="checkbox" class="op" value="/"> ÷
+              </label>
+
+              <div class="form-group" style="margin-left:12px;">
+                <label for="max-num">Max number:
+                  <span id="max-num-label">10</span>
+                </label>
+                <input id="max-num" type="range" min="10" max="50" value="10" class="form-control" style="width:200px;">
+              </div>
+            </div>
+          </div>
+
+          <div class="hud">
+            <div class="hud-item">
+              <div class="hud-label">Time</div>
+              <div id="time-left" class="hud-value">10</div>
+            </div>
+            <div class="hud-item">
+              <div class="hud-label">Score</div>
+              <div class="hud-value"><span id="score">0</span></div>
+            </div>
+            <div class="hud-item">
+              <div class="hud-label">High</div>
+              <div class="hud-value"><span id="high-score">0</span></div>
+            </div>
+          </div>
+
+          <h1 id="equation" class="equation">—</h1>
+
+          <input id="user-input" type="number" class="form-control input-lg answer" placeholder="Type answer & press Enter" />
+
+          <div class="btn-group" role="group" aria-label="game controls" style="margin-top:12px;">
+            <button id="start-btn" class="btn btn-primary">Start</button>
+            <button id="restart-btn" class="btn btn-danger">Restart</button>
+          </div>
+
+          <p id="status" class="status text-muted">Game not started. Press Start or type in the box.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

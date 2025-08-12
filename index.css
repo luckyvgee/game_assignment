@@ -1,0 +1,12 @@
+/* Basic styles to make it readable; tweak freely */
+body { background:#0f172a; color:#e5e7eb; }
+.title { color:#38bdf8; font-weight:700; }
+.well { background:#0b1220; border-color:#263041; color:#cbd5e1; }
+.hud { display:flex; gap:14px; margin:10px 0 6px; }
+.hud-item { background:#0b1220; border:1px solid #263041; border-radius:8px; padding:10px 14px; text-align:center; min-width:90px; }
+.hud-label { font-size:12px; color:#94a3b8; text-transform:uppercase; letter-spacing:.08em; }
+.hud-value { font-size:24px; font-weight:800; }
+.equation { font-size:60px; font-weight:800; margin:8px 0 4px; text-align:center; }
+.answer { font-size:24px; text-align:center; max-width:320px; margin:0 auto; }
+.status { margin-top:10px; }
+.low { color:#ef4444 !important; }
