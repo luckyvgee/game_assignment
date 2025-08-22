@@ -94,7 +94,7 @@ $(document).ready(function(){
         if (timeLeft === 0) {
           clearInterval(interval);
           interval = undefined;
-          $('#status').text(\"Time's up!\");
+          $('#status').text('Time\'s up!');
           updateHighScore(score);
         }
       }, 1000);
